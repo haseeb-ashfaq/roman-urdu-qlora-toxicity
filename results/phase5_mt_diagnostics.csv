@@ -1,0 +1,8 @@
+Provider,Split,Total_Rows,Translated_OK,OK_Rate,Fallback_to_RU,API_Errors,Refusal_or_Empty,Refusal_Rate,Verbatim_Jacc80,Verbatim_Rate,Mean_Jaccard,Elapsed_s,MT_Latency_ms
+GoogleMT_EN,pilot_10,10,0,0.0,10,1,0,,0,,,1.46,
+GoogleMT_EN,test_bal_1000,1000,0,0.0,1000,6,0,,0,,,8.25,
+QwenMT_EN,pilot_10,10,10,1.0,0,0,0,0.0,2,0.2,0.2966,9.52,951.92
+QwenMT_EN,train_1000,1000,1000,1.0,0,0,0,0.0,48,0.048,0.1651,420.77,420.77
+QwenMT_EN,val_500,500,500,1.0,0,0,0,0.0,28,0.056,0.1783,221.04,442.08
+QwenMT_EN,test_bal_1000,1000,1000,1.0,0,0,0,0.0,46,0.046,0.1796,424.92,424.92
+QwenMT_EN,test_imb_1000,1000,1000,1.0,0,0,0,0.0,65,0.065,0.1867,468.9,468.9

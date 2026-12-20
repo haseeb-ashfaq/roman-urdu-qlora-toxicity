@@ -1,0 +1,8 @@
+Slice,n,Toxic_n,Toxic_pct,0Shot_RU_AdjTF1,XLMR_RU_10k_AdjTF1,QLoRA_RU_10k_AdjTF1,QLoRA_Ur_10k_AdjTF1,QLoRA_minus_XLMR_pp
+All Imbalanced_3k,3000,540,18.0,0.6069,0.7533,0.8413,0.8667,8.8
+Len 1-5 words,527,139,26.4,0.7066,0.7732,0.8485,0.8611,7.53
+Len 6-15 words,1075,233,21.7,0.6224,0.7333,0.8373,0.872,10.4
+Len 16-30 words,797,107,13.4,0.5235,0.7583,0.8286,0.8585,7.03
+Len >30 words,601,61,10.1,0.5253,0.7717,0.8621,0.873,9.04
+Orthographic noise (elong/glued),282,76,27.0,0.6878,0.7733,0.8831,0.9079,10.98
+Clean spelling (no elong/glued),2718,464,17.1,0.5953,0.7503,0.8344,0.8599,8.42

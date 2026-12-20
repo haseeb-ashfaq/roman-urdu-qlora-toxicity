@@ -1,0 +1,73 @@
+﻿Eval_Split,row_idx,Toxic,match_ru,match_ur,Roman_Urdu,Urdu
+val_bal_2k,3,0,0,1,Assalam-u-alaikum, السلام علیکم 
+val_bal_2k,83,0,0,1,Aahhahahaha, آہاہاہاہا 
+val_bal_2k,110,0,0,1,Boht khoob, بہت خوب 
+val_bal_2k,386,1,0,1,Kuttay ka bucha, کتے کا بچہ 
+val_bal_2k,407,0,0,1,lol XD, لول 
+val_bal_2k,467,1,0,1,Kutta bhoak rha hy, کتا بھونک رہا ہے 
+val_bal_2k,532,0,1,1,funny video, فنی ویڈیو 
+val_bal_2k,667,0,0,1,Haayeee, ہائے 
+val_bal_2k,675,0,0,1,Zaberdast, زبردست 
+val_bal_2k,754,0,0,1,Bahoot khub, بہت خوب 
+val_bal_2k,885,1,0,1,maa ki koos, ماں کی کس 
+val_bal_2k,1017,0,1,1,haha, ہاہا 
+val_bal_2k,1044,1,1,1,Mera lund le lo, میرا لنڈ لے لو 
+val_bal_2k,1064,1,1,0,lakh di lAnat, لکھ دی لعنت 
+val_bal_2k,1068,1,0,1,Teri MAA ki chud, تیری ماں کی چوت 
+val_bal_2k,1283,1,0,1,Bhen chot, بہن چود 
+val_bal_2k,1313,1,0,1,lannat, لعنت 
+val_bal_2k,1357,1,0,1,Ek dam bakwas, اک دم بکواس 
+val_bal_2k,1394,1,1,1,Lanat, لعنت 
+val_bal_2k,1509,1,1,1,lannat ho, لعنت ہو 
+val_bal_2k,1753,1,0,1,Haramikiulaad, حرامی کی اولاد 
+val_bal_2k,1789,0,0,1,zabardast, زبردست 
+val_bal_2k,1878,1,0,1,Chutyaa, چوتیا 
+val_bal_2k,1903,0,0,1,hmmmmm, ہم 
+val_bal_2k,1934,1,0,1,looley, للے 
+test_bal_3k,186,0,0,1,Love frm Pakistan, لو فرام پاکستان 
+test_bal_3k,274,1,1,1,#PKMKB, # پاکستان کی ماں کا بھوسڑا 
+test_bal_3k,475,1,0,1,Kuati, کتی 
+test_bal_3k,692,1,1,1,Bakwas, بکواس 
+test_bal_3k,718,1,0,1,gandu, گانڈو 
+test_bal_3k,784,1,0,1,Jahill, جاہل 
+test_bal_3k,833,1,0,1,kutti ki bAchi, کتی کی بچی 
+test_bal_3k,945,0,0,1,Hahahahahah, ہاہاہاہاہاہا 
+test_bal_3k,1034,1,1,1,BAKWAS, بکواس 
+test_bal_3k,1083,1,0,1,ln p chr, لن پہ چڑھ 
+test_bal_3k,1117,1,0,1,Tari ma ki chut, تیری ماں کی چوت 
+test_bal_3k,1134,0,0,1,Insha Allah, ان شاء اللہ 
+test_bal_3k,1187,1,0,1,Teri ma ki xhoot, تیری ماں کی چوت 
+test_bal_3k,1358,1,0,1,Teri maa ki chut, تیری ماں کی چوت 
+test_bal_3k,1638,1,0,1,Randii saliiii, رنڈی سالی 
+test_bal_3k,1863,1,0,1,Moodi ka dalaal, موڈی کا دلال 
+test_bal_3k,1914,1,0,1,Gando, گانڈو 
+test_bal_3k,2077,1,1,1,pagal, پاگل 
+test_bal_3k,2162,1,0,1,Bakwas show, بکواس شو 
+test_bal_3k,2335,1,0,1,Kutee ki bachi, کتی کی بچی 
+test_bal_3k,2459,1,0,1,Chutiya, چوتیا 
+test_bal_3k,2549,1,0,1,kambakht, کمبخت 
+test_bal_3k,2794,0,1,1,wazeer ney kaha ke hukoomat ka Mansha ghurba ke liye behtar tibbi khidmaat faraham kiye jayen, وزیر نے کہا کہ حکومت کا منشا غرباء کے لیے بہتر طبی خدمات فراہم کیے جائیں 
+test_bal_3k,2855,0,1,0,Stupid, اسٹوپڈ 
+test_bal_3k,2967,1,0,1,Endia ki maa ka bhosda, انڈیا کی ماں کا بھوسڑا 
+test_bal_3k,2969,1,0,1,Bkawas, بکواس 
+test_imb_3k,180,1,0,1,Lakh di lannat, لاکھ دی لعنت 
+test_imb_3k,383,0,0,1,you r ri8, یو آر رائٹ 
+test_imb_3k,663,1,0,1,Fuck u, فک یو 
+test_imb_3k,699,0,0,1,Hahahhaha, ہاہاہاہا 
+test_imb_3k,726,1,0,1,Teri maa ki chuit, تیری ماں کی چوت 
+test_imb_3k,773,0,0,1,Hai, ہے 
+test_imb_3k,777,0,0,1,or or or???, اور اور اور ؟ ؟ ؟ 
+test_imb_3k,841,0,0,1,Hahahahha, ہاہاہاہا 
+test_imb_3k,936,0,0,1,Pak Army zindabaad, پاک آرمی زندہ باد 
+test_imb_3k,1103,1,0,1,Jahalat ki intiha, جہالت کی انتہا 
+test_imb_3k,1266,0,0,1,llol, لول 
+test_imb_3k,1672,1,0,1,gandoo, گانڈو 
+test_imb_3k,1677,0,0,1,Ap ko bhe, آپ کو بھی 
+test_imb_3k,2080,0,0,1,Heheheh..:)), ہی ہی ہی 
+test_imb_3k,2083,0,0,1,Hehehe, ہی ہی ہی 
+test_imb_3k,2146,0,0,1,Blkul, بالکل 
+test_imb_3k,2315,0,0,1,HahahhahahHa, ہاہاہاہاہا 
+test_imb_3k,2441,0,0,1,hain, ہیں 
+test_imb_3k,2492,0,0,1,bohat achi batein hein, بہت اچھی باتیں ہیں 
+test_imb_3k,2624,1,0,1,Bhan chood, بہن چود 
+test_imb_3k,2667,0,0,1,Is cheez ke upar nhi bolneka, اس چیز کے اوپر نہیں بولنے کا 

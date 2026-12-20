@@ -1,0 +1,61 @@
+﻿row_idx,winner,true_label,qlora_ru10k_pred_adj,qlora_ru10k_prob_adj,qlora_ur10k_pred_adj,xlmr_ru10k_pred_adj,xlmr_ur10k_pred_adj,qwen_0shot_pred_adj,unanimous_3model_err,word_count,has_orth_noise,Roman_Urdu,Urdu,error_category,notes
+428,QLoRA_10k,0,0,0.0453,0,1,0,0,0,3,0,sailendra pal driyapur, سایلیندرا پل دریاپور ,,
+737,QLoRA_10k,1,1,0.5658,0,0,0,1,0,13,0,"ye konc shutup call hy.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Dr zakir naik ne jawab to de diya", یہ کونسی شٹ اپ کال ہے . ڈاکٹر ذاکر نیک نے جواب تو دے دیا ,,
+2558,QLoRA_10k,0,0,0.0059,1,1,1,1,0,7,1,pay gyi wahi Aunty Ovi Tuuttt k, پے گئی وہی آنٹی اووی ٹٹ کے ,,
+1866,QLoRA_10k,1,1,0.562,1,0,1,1,0,114,0,"ek to is channel k admin k kahu ga k ay harami insani to pehly thk se likh k to kiske bare ma kya likh rha ha ek Naik shakhs k bare ma to esa bol rha hai, wo hindu jo sirf kisi se ayat le k jahilo ki tarha is show ma agya, orDr Zakir Naik ne use surat parh k tarjuma kar k baqaida hawala de kr use btaya ab wo musalmN to ni ha use kya khak samjh aye gi? kya idr baki jo log mera comment parh rhy unhy samjh i na k zakir naik ne kya kaha jb sb ko samjh i to zra dehan to b dy samjha", اک تو اس چینل کے ایڈمن کو کہوں گا کے اے حرامی انسانی تو پہلے ٹھیک سے لکھ کے تو کس کے بارے میں کیا لکھ رہا ہے اک نیک شخص کے بارے میں تو ایسا بول رہا ہے ، وہ ہندو جو صرف کسی سے آیت لے کے جاہلوں کی طرح اس شو میں آگیا ، اورڈر ذاکر نائک نے اسے سورت پڑھ کے ترجمہ کر کے باقاعدہ حوالہ دے کر اسے بتایا اب وہ مسلمان تو نہیں ہے اسے کیا خاک سمجھ آئے گی ؟ کیا ادھر باقی جو لوگ میرا کمنٹ پڑھ رہے انہیں سمجھ آئی نا کہ ذاکر نائک نے کیا کہا جب سب کو سمجھ آئی تو ذرا دھیان تو بھی دے سمجھا ,,
+2432,QLoRA_10k,1,1,0.9433,1,0,1,1,0,8,0,Brick Wall o bhai tv host hai pagly, برک وال او بھائی ٹی وی ہوسٹ ہے پگلے ,,
+378,QLoRA_10k,1,1,0.9643,0,0,0,1,0,33,0,Abhe ye bol raha he ak letest interview me ye bol raha he imran khan khan akal se kam lo agar me porki kabaile area me nahi bhejta to porkistn ko kuchal deta, ابھی یہ بول رہا ہے اک لیٹیسٹ انٹرویو میں یہ بول رہا ہے عمران خان خان عقل سے کام لو اگر میں پورکی قبائلی ایریہ میں نہیں بھیجتا تو پورکستان کو کچل دیتا ,,
+498,QLoRA_10k,1,1,0.7852,1,0,0,1,0,10,0,Apne abu ko maro jota jis ka qabil h wo, اپنے ابو کو مارو جوتا جس کے قابل ہے وہ ,,
+1101,QLoRA_10k,0,0,0.0203,0,1,0,0,0,13,0,manoor our pasha ki joori achi hai kash ye sach main ban jaye, ماحنور اور پاشا کی جوڑی اچھی ہے کاش یہ سچ میں بن جائے ,,
+1979,QLoRA_10k,0,0,0.0005,0,1,0,0,0,6,0,aunty ko paigham da dai :p, آنٹی کو پیغام دے دئیں : ,,
+1668,QLoRA_10k,1,1,0.8791,1,0,1,1,0,3,0,Saudi ke aulad, سعودی کی اولاد ,,
+1643,QLoRA_10k,1,1,0.7981,1,0,1,1,0,45,0,"Aye Mushrikon, Jahannum tumhara intezaar kar raha hai. Ilam e Haq nahin, Laanat e Gumrahi hai. Tum log Nabi ki Taleem ke mukhalif ho aur Insha'Allah iska Hisaab barzakh se shuru hoga, us waqt koi Tauba ya koi Peer kaam nahin ayenga, sirf tumhare Amaal.", اے مشرکوں ، جہنم تمہارا انتظار کر رہا ہے . علم حق نہیں ، لعنت گمراہی ہے . تم لوگ نبی کی تعلیم کے مخالف ہو اور ان شاء اللہ اس کا حساب برزخ سے شروع ہوگا ، اس وقت کوئی توبہ یا کوئی پیر کام نہیں آیئنگے ، صرف تمھارے اعمال . ,,
+2712,QLoRA_10k,0,0,0.0117,0,1,0,1,0,3,0,"Kisanon ki khodkshyan,3", کسانوں کی خودکشیاں ، 3 ,,
+1121,QLoRA_10k,0,0,0.1175,0,1,0,1,0,17,0,Ali bhai tajiyadari ki hesiyat ko expose kro ye log shirk krte h tajiyadari k nam pr, علی بھائی تعزیہ داری کی حیثیت کو ایکسپوز کرو یہ لوگ شرک کرتے ہیں تعزیہ داری کے نام پر ,,
+2870,QLoRA_10k,0,0,0.4531,0,1,1,1,0,11,0,india walo Maan jayo k tumhain kargil Mai maar pri Hai., انڈیا والو مان جاؤ کہ تمہیں کارگل میں مار پڑی ہے . ,,
+789,QLoRA_10k,0,0,0.148,1,1,1,1,0,38,1,"duniya ye babu badi besharam are karati hai champat parai rakam
+chalaton ne kar li hai mutthi garam bilkul hi ullu ke patthe hain hum
+hamare se to achha hai baniye ka sala
+apna to baarah mahine ...", دنیا یہ بابو بڑی بےشرم ارے کرتی ہے چمپٹ پرائی رقم چلاتوں نے کر لی ہے مٹھی گرم بالکل ہی الو کے پٹھے ہیں ہم ہمارے سے تو اچھا ہے بنیے کا سالا اپنا تو بارہ مہینے . . . ,,
+404,QLoRA_10k,0,0,0.2042,0,1,0,1,0,3,0,GG baja farmaya, جی جی بجا فرمایا ,,
+889,QLoRA_10k,0,0,0.0097,0,1,0,1,0,4,0,@Ahmed Raza chup gay, @ احمد رضا چھپ گئے ,,
+678,QLoRA_10k,0,0,0.1191,0,1,0,1,0,13,0,Abinandhan kha ha ab ? Khai Abinandhan Pakistani to nai ho gya ?, ابھی نندن کہاں ہے آب ؟ کہیں ابھی نندن پاکستانی تو نہیں ہو گیا ؟ ,,
+1330,QLoRA_10k,1,1,0.972,1,0,1,1,0,13,0,Asa politicians ko to mulk sa niakal dana chaeya sala gadar kahi ka, ایسے پولیٹیشنز کو تو ملک سے نکال دینا چاہیے سالا غدار کہیں کا ,,
+930,QLoRA_10k,1,1,0.9643,0,0,0,1,0,12,0,Mujhea zarurat hain. Tum maro ples. I'll provide you the zehr required, مجھے ضرورت ہیں . تم مرو پلیز . آئی’ل پرووائیڈ یو دا زہر ریکوائرڈ ,,
+166,XLMR_10k,1,0,0.0685,0,1,1,0,0,35,0,"Nav Kaur Pahle caller se baat kar lete hai "" Hellew"" hellew"". merko doctor shaab she baat karni hai. doctor shaab merko 2 din se tatti ni aa rahi. girl - kya nahi aa rahi??"," ناو کور پہلے کالر سے بات کر لیتے ہے "" ہیلیو "" ہیلیو "" . میرکو ڈاکٹر شاب شی بات کرنی ہے . ڈاکٹر شاب میرکو 2 دن سے ٹٹی نہیں آ رہی . گرل - کیا نہیں آ رہی ؟ ؟ ",,
+1473,XLMR_10k,0,1,0.5581,0,0,0,1,0,14,0, is douran sumini lout aayi aur shohar ke sath rehne ki khwahish zahir ki, اس دوران سومینی لوٹ آئی اور شوہر کے ساتھ رہنے کی خواہش ظاہر کی ,,
+431,XLMR_10k,1,0,0.1666,0,1,1,0,0,2,0,bhen yakka, بہن یکا ,,
+21,XLMR_10k,1,0,0.0025,0,1,0,0,1,11,0,Itne khoobsurat gaane ko kisi muthal ne hi dislike kiya hoga?, اتنے خوبصورت گانے کو کسی مٹھل نے ہی ڈس لائک کیا ہوگا ؟ ,,
+1751,XLMR_10k,0,1,0.8705,1,0,1,1,1,3,0,Zharne bahenge wtf, زرنے بہینگے وٹ دی فک ,,
+1907,XLMR_10k,0,1,0.6756,1,0,0,1,0,3,0,Jani you h9, جانی یو ح9 ,,
+2595,XLMR_10k,1,0,0.1894,1,1,1,1,0,36,0,Mahesh Kashyap kia kare Hindu ki awlad tum kia jano Islam k bare me uff Allah pata nai hamara tho hal bura hoga magar ap logo ka kia hoga Dr zakir naik k sath Allah he, مہیش کشیپ کیا کرے ہندو کی اولاد تم کیا جانو اسلام کے بارے میں اف اللہ پتہ نہیں ہمارا تو حَال برا ہو گا مگر آپ لوگوں کا کیا ہو گا ڈاکٹر ذاکر نائک کے ساتھ اللہ ہے ,,
+2283,XLMR_10k,1,0,0.0102,1,1,1,0,0,16,0,Peshab peny wali qoom kabi jang nhi kr sakti pakistan army zindabad Pakistan air force zindabad, پیشاب پینے والی قوم کبھی جنگ نہیں کر سکتی پاکستان آرمی زندہ باد پاکستان ایئر فورس زندہ باد ,,
+2061,XLMR_10k,0,1,0.874,1,0,1,1,1,22,0,Muhammed Rafiq nam muhammad zuban shetan ki u galia dy ap me or agly me kia frk rh jay ga bhai afsos, محمد رفیق نام محمد زبان شیطان کی یو گالیاں دے آپ میں اور اگلے میں کیا فرق رہ جائے گا بھائی افسوس ,,
+1150,XLMR_10k,0,1,0.7216,0,0,0,1,0,22,0,aur bar bar ghar ki diwar toodh kar andar Ara hai aur zaban Nikal rah hai to matalab kya hai bhai .snake, اور بار بار گھر کی دیوار ٹوڑ کر اندر آراء ہے اور زبان نکل راہ ہے تو مطلب کیا ہے بھائی . اسنیک ,,
